@@ -37,7 +37,7 @@
     {
       "category": "Backend & Frameworks",
       "icon": "server",
-      "items": ["PHP", "Laravel", "CodeIgniter", "Node.js", "NestJS", "Express.js", "REST API", "Microservices"]
+      "items": ["PHP", "Laravel", "CodeIgniter", "Node.js", "NestJS", "Express.js", "REST API", "Microservices", "Python (Basic)"]
     },
     {
       "category": "Frontend",
@@ -109,77 +109,95 @@
       "url": "https://familj.se/",
       "description": "Swedish app for expectant and current parents — name swiping, checklists, a shared family calendar and meal planning.",
       "tech": ["Next.js", "NestJS", "MongoDB"],
-      "featured": true
+      "featured": true,
+      "image": "/assets/projects/familj.jpg",
+      "inCv": true
     },
     {
       "title": "TEPTH",
       "url": "https://tepth.org",
-      "description": "Public website with a separate React admin panel, powered by an Express.js API and PostgreSQL.",
+      "description": "The Exam Preparation & Testing House — public website with a separate React admin panel, powered by an Express.js API and PostgreSQL.",
       "tech": ["Next.js", "React.js", "Express.js", "PostgreSQL"],
-      "featured": true
+      "featured": true,
+      "image": "/assets/projects/tepth-logo.png",
+      "imageFit": "contain",
+      "inCv": true
     },
     {
       "title": "Vannee Golden Sands",
       "url": "https://service.vanneegoldensands.com",
       "description": "Beachfront resort platform on Koh Phangan, Thailand — room booking, dining and wellness, with a React admin panel.",
       "tech": ["Next.js", "React.js", "Express.js", "PostgreSQL"],
-      "featured": true
+      "featured": true,
+      "image": "/assets/projects/vannee-golden-sands.jpg",
+      "inCv": true
     },
     {
       "title": "OUM Security",
       "url": "https://app.oumsecurity.com",
-      "description": "Security management web application with a React frontend and Laravel API.",
+      "description": "Security-guard operations platform — live officer map, task and service scheduling, daily attendance, license-expiration tracking, incident reports and in-app chat.",
       "tech": ["React.js", "Laravel", "MySQL"],
-      "featured": false
+      "featured": false,
+      "image": "/assets/projects/oum-security.jpg"
     },
     {
       "title": "Extraordinary Hunting League",
       "url": "https://extraordinaryhuntingleague.com/",
-      "description": "Web app for the Extraordinary Hunting League competition platform.",
+      "description": "\"Hit or Miss\" video-judging platform for the league — judges score hunting videos through queues, with daily to yearly hit/miss statistics and conflict review.",
       "tech": ["React.js", "Laravel", "MySQL"],
-      "featured": false
+      "featured": false,
+      "image": "/assets/projects/extraordinary-hunting-league.jpg"
     },
     {
       "title": "ExoHL",
       "url": "https://exohl.com/",
-      "description": "Bird-hunting competition site with videos, statistics, merchandise and donations for hunters and supporters.",
+      "description": "Championship bird-hunting site — upcoming competitions, featured hunting videos, league leaderboards, merchandise and donations.",
       "tech": ["Bootstrap", "Laravel", "MySQL"],
-      "featured": false
+      "featured": false,
+      "image": "/assets/projects/exohl.jpg"
     },
     {
       "title": "Zenkit",
       "url": "https://zenkit.app/",
       "description": "Web application with a React frontend and Laravel backend.",
       "tech": ["React.js", "Laravel", "MySQL"],
-      "featured": false
+      "featured": false,
+      "image": "/assets/projects/zenkit.jpg"
     },
     {
       "title": "University Gateway",
       "url": "https://universitygateway.io",
       "description": "Platform connecting international universities with recruitment partners and students — admissions, visa guidance and program matching.",
       "tech": ["Laravel", "React.js", "Bootstrap", "MySQL"],
-      "featured": true
+      "featured": true,
+      "image": "/assets/projects/university-gateway.jpg",
+      "inCv": true
     },
     {
       "title": "Eskayef Pharmaceuticals",
       "url": "https://www.skfbd.com",
       "description": "Official website of Eskayef Pharmaceuticals (SK+F), presenting products, facilities and accreditations.",
       "tech": ["Laravel", "JavaScript", "Bootstrap", "MySQL"],
-      "featured": false
+      "featured": false,
+      "image": "/assets/projects/eskayef.jpg",
+      "inCv": true
     },
     {
       "title": "Axon Corporation — E-Commerce",
       "url": "https://axoncorporation.com.au",
       "description": "Australian online store for hessian, jute and biodegradable products for gardeners, landscapers and wholesale buyers.",
       "tech": ["Laravel", "JavaScript", "Bootstrap", "MySQL"],
-      "featured": false
+      "featured": false,
+      "image": "/assets/projects/axon-corporation.jpg",
+      "inCv": true
     },
     {
       "title": "Education CRM",
       "url": "https://education.sveducrm.com",
-      "description": "CRM for managing students, leads and applications in the education sector.",
+      "description": "CRM for the education sector — student and lead management, support tickets, email templates with attachments and live chat with message templates.",
       "tech": ["Laravel", "React.js", "MySQL"],
-      "featured": false
+      "featured": false,
+      "image": "/assets/projects/education-crm.jpg"
     },
     {
       "title": "HRM System",

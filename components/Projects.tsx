@@ -47,11 +47,19 @@ export default function Projects({ projects }: { projects: Project[] }) {
           const i = projects.indexOf(p);
           return (
             <article className="card project" key={p.url} style={{ animationDelay: `${(list.indexOf(p) % 6) * 60}ms` }}>
-              <div className="project-thumb" style={{ ["--thumb" as string]: gradients[i % gradients.length] }}>
+              <div
+                className={`project-thumb${p.image ? " has-image" : ""}${p.imageFit === "contain" ? " is-logo" : ""}`}
+                style={{ ["--thumb" as string]: gradients[i % gradients.length] }}
+              >
                 {p.featured && <span className="badge-featured">★ Featured</span>}
-                <span className="project-initial" aria-hidden="true">
-                  {initials(p.title)}
-                </span>
+                {p.image ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={p.image} alt={`${p.title} screenshot`} loading="lazy" decoding="async" />
+                ) : (
+                  <span className="project-initial" aria-hidden="true">
+                    {initials(p.title)}
+                  </span>
+                )}
               </div>
               <div className="project-body">
                 <div className="project-title">

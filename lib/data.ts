@@ -3,7 +3,7 @@ import raw from "@/data/portfolio.json";
 export type Social = { label: string; url: string; icon: string };
 export type SkillGroup = { category: string; icon: string; items: string[] };
 export type Job = { role: string; company: string; start: string; end: string; points: string[] };
-export type Project = { title: string; url: string; description: string; tech: string[]; featured?: boolean };
+export type Project = { title: string; url: string; description: string; tech: string[]; featured?: boolean; inCv?: boolean; image?: string; imageFit?: "cover" | "contain" };
 export type OpenSource = { title: string; url: string; description: string; tech: string[] };
 export type Education = { institution: string; degree: string; year: string };
 

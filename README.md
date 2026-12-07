@@ -22,6 +22,16 @@ The project filter buttons, stats (project count etc.) and the SEO data are all 
 
 To replace your photo or CV, overwrite `public/assets/profile.jpg` or `public/assets/Shafiul-Naeem-Rifat-CV.pdf`.
 
+## Update the CV
+
+The CV (`public/assets/Shafiul-Naeem-Rifat-CV.pdf`) is generated from the same `portfolio.json`, styled like the website:
+
+```bash
+npm run cv
+```
+
+Run it after editing the JSON, then commit the new PDF. It needs Google Chrome installed.
+
 ## Run locally
 
 ```bash

@@ -171,10 +171,57 @@ export default function Home() {
           </div>
         </section>
 
+        {/* EXPERIENCE */}
+        <section className="section" id="experience">
+          <div className="container">
+            <SectionTitle n="02">Experience</SectionTitle>
+            <div className="timeline">
+              {experience.map((j) => (
+                <article className={`card tl-item reveal${j.end === "Present" ? " current" : ""}`} key={j.company + j.start}>
+                  <span className="tl-dot" aria-hidden="true" />
+                  <div className="tl-head">
+                    <div>
+                      <h3 className="tl-role">{j.role}</h3>
+                      <div className="tl-company">{j.company}</div>
+                    </div>
+                    <span className="tl-date">
+                      {j.start} — {j.end}
+                    </span>
+                  </div>
+                  <ul className="tl-points">
+                    {j.points.map((p, i) => (
+                      <li key={i}>{p}</li>
+                    ))}
+                  </ul>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* EDUCATION */}
+        <section className="section" id="education">
+          <div className="container">
+            <SectionTitle n="03">Education</SectionTitle>
+            <div className="edu-grid">
+              {education.map((e) => (
+                <div className="card edu-card reveal" key={e.institution}>
+                  <span className="skill-ico">
+                    <Icon name="graduation" />
+                  </span>
+                  <h3>{e.institution}</h3>
+                  <p>{e.degree}</p>
+                  <span className="edu-year">{e.year}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* SKILLS */}
         <section className="section" id="skills">
           <div className="container">
-            <SectionTitle n="02">Skills &amp; Tools</SectionTitle>
+            <SectionTitle n="04">Skills &amp; Tools</SectionTitle>
             <div className="skills-grid">
               {skills.map((g) => (
                 <div className="card skill-card reveal" key={g.category}>
@@ -200,38 +247,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* EXPERIENCE */}
-        <section className="section" id="experience">
-          <div className="container">
-            <SectionTitle n="03">Experience</SectionTitle>
-            <div className="timeline">
-              {experience.map((j) => (
-                <article className={`card tl-item reveal${j.end === "Present" ? " current" : ""}`} key={j.company + j.start}>
-                  <span className="tl-dot" aria-hidden="true" />
-                  <div className="tl-head">
-                    <div>
-                      <h3 className="tl-role">{j.role}</h3>
-                      <div className="tl-company">{j.company}</div>
-                    </div>
-                    <span className="tl-date">
-                      {j.start} — {j.end}
-                    </span>
-                  </div>
-                  <ul className="tl-points">
-                    {j.points.map((p, i) => (
-                      <li key={i}>{p}</li>
-                    ))}
-                  </ul>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
         {/* PROJECTS */}
         <section className="section" id="projects">
           <div className="container">
-            <SectionTitle n="04">Projects</SectionTitle>
+            <SectionTitle n="05">Projects</SectionTitle>
             <p className="section-sub reveal">Live products I&apos;ve built and shipped. Filter by technology:</p>
             <Projects projects={projects} />
           </div>
@@ -240,7 +259,7 @@ export default function Home() {
         {/* OPEN SOURCE */}
         <section className="section" id="opensource">
           <div className="container">
-            <SectionTitle n="05">Open Source</SectionTitle>
+            <SectionTitle n="06">Open Source</SectionTitle>
             <div className="os-grid">
               {openSource.map((o) => (
                 <article className="card os-card reveal" key={o.title}>
@@ -266,25 +285,6 @@ export default function Home() {
                     ))}
                   </ul>
                 </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* EDUCATION */}
-        <section className="section" id="education">
-          <div className="container">
-            <SectionTitle n="06">Education</SectionTitle>
-            <div className="edu-grid">
-              {education.map((e) => (
-                <div className="card edu-card reveal" key={e.institution}>
-                  <span className="skill-ico">
-                    <Icon name="graduation" />
-                  </span>
-                  <h3>{e.institution}</h3>
-                  <p>{e.degree}</p>
-                  <span className="edu-year">{e.year}</span>
-                </div>
               ))}
             </div>
           </div>
