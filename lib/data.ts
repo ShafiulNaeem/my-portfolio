@@ -22,6 +22,7 @@ export type Portfolio = {
     yearsOfExperience: string;
     available: boolean;
     summary: string;
+    cvSummary?: string;
     about: string[];
     socials: Social[];
   };

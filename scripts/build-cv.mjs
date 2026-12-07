@@ -43,7 +43,8 @@ const contacts = [
   ["location", esc(profile.location)],
 ].filter(Boolean);
 
-const summary = `${profile.title} with ${profile.yearsOfExperience} years of experience designing and building scalable web applications, REST APIs and microservices. ${profile.about
+// CV-only summary from the JSON ("cvSummary"); falls back to one built from the website About text
+const summary = profile.cvSummary || `${profile.title} with ${profile.yearsOfExperience} years of experience designing and building scalable web applications, REST APIs and microservices. ${profile.about
   .slice(0, 2)
   .join(" ")
   .replace(/^I'm a highly motivated software engineer specializing in /, "Specialized in ")}`;
@@ -58,8 +59,6 @@ const section = (title, items) => {
   return `<section><div class="keep"><h2>${title}</h2>${list[0] ?? ""}</div>${list.slice(1).join("")}</section>`;
 };
 
-// Top keywords shown under the title (boosts ATS keyword match, reads like a tagline)
-const keyStack = ["Laravel", "NestJS", "Node.js", "Express.js", "React.js", "Next.js", "MySQL", "PostgreSQL", "MongoDB", "AWS"];
 
 const html = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
@@ -80,8 +79,6 @@ const html = `<!DOCTYPE html>
   .head { flex: 1; min-width: 0; }
   h1 { font-size: 22pt; font-weight: 700; letter-spacing: 0; line-height: 1.05; white-space: nowrap; }
   .title { font-size: 9.2pt; font-weight: 600; letter-spacing: 0; text-transform: uppercase; margin-top: 5px; white-space: nowrap; }
-  .stack { font-size: 8.2pt; margin-top: 7px; line-height: 1.55; }
-  .stack span { white-space: nowrap; }
   .contacts { list-style: none; font-size: 8.4pt; flex: none; border-left: 1px solid #000; padding-left: 12px; }
   .contacts li { display: flex; align-items: center; gap: 7px; margin-bottom: 3.2px; }
   .contacts li:last-child { margin-bottom: 0; }
@@ -128,7 +125,6 @@ const html = `<!DOCTYPE html>
   <div class="head">
     <h1>${esc(profile.name)}</h1>
     <div class="title">${esc(profile.title)} &nbsp;·&nbsp; ${esc(profile.yearsOfExperience)} Years</div>
-    <div class="stack">${keyStack.map((k, i) => `<span>${esc(k)}${i < keyStack.length - 1 ? " &nbsp;·" : ""}</span>`).join(" ")}</div>
   </div>
   <ul class="contacts">${contacts.map(([i, t]) => `<li>${ico(i)}<span>${t}</span></li>`).join("")}</ul>
 </header>

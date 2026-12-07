@@ -19,9 +19,10 @@
     "yearsOfExperience": "5+",
     "available": true,
     "summary": "Software engineer with 5+ years of experience building scalable web applications, REST APIs and microservices — from database design to cloud deployment.",
+    "cvSummary": "Software Engineer with 5+ years of experience designing and building scalable web applications, REST APIs and microservices. Specialized in application architecture and complex problem-solving. My core strength is the backend: Laravel and NestJS, REST APIs and microservices, backed by MySQL, PostgreSQL and MongoDB. On the frontend I work with Vue.js, and I deploy to AWS (EC2, S3), VPS servers and cPanel. I work in Agile teams and care about secure, well-tested code.",
     "about": [
-      "I'm a highly motivated software engineer specializing in application architecture and complex problem-solving. My core strength is the backend: Laravel, NestJS and Express.js, REST APIs and microservices, backed by MySQL, PostgreSQL and MongoDB.",
-      "On the frontend I build with React.js, Next.js and Vue.js, and I deploy to AWS (EC2, S3), VPS servers and cPanel. I work in Agile teams and care about secure, well-tested code.",
+      "I'm a highly motivated software engineer specializing in application architecture and complex problem-solving. My core strength is the backend: Laravel and NestJS, REST APIs and microservices, backed by MySQL, PostgreSQL and MongoDB.",
+      "On the frontend I work with Vue.js, and I deploy to AWS (EC2, S3), VPS servers and cPanel. I work in Agile teams and care about secure, well-tested code.",
       "I use AI tools like Claude and ChatGPT every day to move faster — for prototyping, code review, debugging and documentation."
     ],
     "socials": [
