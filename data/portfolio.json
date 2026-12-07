@@ -1,0 +1,216 @@
+{
+  "site": {
+    "url": "https://shafiulnaeemrifat.netlify.app",
+    "title": "Shafiul Naeem Rifat — Software Engineer | Laravel, NestJS, Node.js",
+    "description": "Portfolio of Shafiul Naeem Rifat, a Dhaka-based software engineer with 5+ years of experience building scalable web apps, REST APIs and microservices with Laravel, NestJS, Express.js, Next.js, React, MySQL, PostgreSQL and MongoDB.",
+    "keywords": ["Shafiul Naeem Rifat", "Software Engineer", "Backend Engineer", "Laravel Developer", "NestJS Developer", "Node.js Developer", "Express.js", "Next.js", "React Developer", "Full Stack Developer Bangladesh", "Dhaka", "PHP Developer", "REST API", "Microservices", "MySQL", "PostgreSQL", "MongoDB", "AWS"]
+  },
+
+  "profile": {
+    "name": "Shafiul Naeem Rifat",
+    "title": "Software Engineer",
+    "roles": ["Software Engineer", "Laravel & NestJS Specialist"],
+    "location": "Agargaon, Dhaka, Bangladesh",
+    "email": "shafiulnaeemrifat@gmail.com",
+    "phone": "+880 1745-320587",
+    "whatsapp": "8801745320587",
+    "photo": "/assets/profile.jpg",
+    "resume": "/assets/Shafiul-Naeem-Rifat-CV.pdf",
+    "yearsOfExperience": "5+",
+    "available": true,
+    "summary": "Software engineer with 5+ years of experience building scalable web applications, REST APIs and microservices — from database design to cloud deployment.",
+    "about": [
+      "I'm a highly motivated software engineer specializing in application architecture and complex problem-solving. My core strength is the backend: Laravel, NestJS and Express.js, REST APIs and microservices, backed by MySQL, PostgreSQL and MongoDB.",
+      "On the frontend I build with React.js, Next.js and Vue.js, and I deploy to AWS (EC2, S3), VPS servers and cPanel. I work in Agile teams and care about secure, well-tested code.",
+      "I use AI tools like Claude and ChatGPT every day to move faster — for prototyping, code review, debugging and documentation."
+    ],
+    "socials": [
+      { "label": "GitHub", "url": "https://github.com/ShafiulNaeem", "icon": "github" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/shafiul-naeem-rifat-334b5313a", "icon": "linkedin" },
+      { "label": "Facebook", "url": "https://www.facebook.com/rifat.naeem.52/", "icon": "facebook" },
+      { "label": "WhatsApp", "url": "https://wa.me/8801745320587", "icon": "whatsapp" },
+      { "label": "Email", "url": "mailto:shafiulnaeemrifat@gmail.com", "icon": "mail" }
+    ]
+  },
+
+  "skills": [
+    {
+      "category": "Backend & Frameworks",
+      "icon": "server",
+      "items": ["PHP", "Laravel", "CodeIgniter", "Node.js", "NestJS", "Express.js", "REST API", "Microservices"]
+    },
+    {
+      "category": "Frontend",
+      "icon": "layout",
+      "items": ["Vue.js", "JavaScript", "jQuery", "HTML", "CSS", "Bootstrap"]
+    },
+    {
+      "category": "Databases",
+      "icon": "database",
+      "items": ["MySQL", "PostgreSQL", "MongoDB", "Database Design"]
+    },
+    {
+      "category": "Cloud & DevOps",
+      "icon": "cloud",
+      "items": ["AWS EC2", "AWS S3", "VPS Server", "cPanel", "Linux (Ubuntu/CentOS)", "Git", "Bitbucket", "Netlify"]
+    },
+    {
+      "category": "AI Tools",
+      "icon": "sparkles",
+      "items": ["Claude", "ChatGPT", "AI-assisted development"]
+    },
+    {
+      "category": "Architecture & Practices",
+      "icon": "layers",
+      "items": ["Application Architecture", "Unit Testing", "Feature Testing", "Agile/Scrum", "Jira", "Trello"]
+    }
+  ],
+
+  "experience": [
+    {
+      "role": "Backend Engineer",
+      "company": "Encoder IT Ltd",
+      "start": "May 2025",
+      "end": "Present",
+      "points": [
+        "Design and implement web applications using the Laravel framework.",
+        "Implement server-side logic and work closely with backend and frontend developers.",
+        "Ensure database inputs are parameterized and security standards are in place.",
+        "Write unit tests to verify behaviour and prevent security breaches."
+      ]
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Golden Infotech Ltd",
+      "start": "Oct 2021",
+      "end": "May 2025",
+      "points": [
+        "Built and launched new applications end to end.",
+        "Worked with management to turn requirements into technical solutions.",
+        "Operated and maintained high-volume websites with a deadline-driven team."
+      ]
+    },
+    {
+      "role": "Application Developer",
+      "company": "International Resource And Development Corporation Ltd",
+      "start": "Mar 2021",
+      "end": "Sep 2021",
+      "points": [
+        "Developed software solutions to meet customer needs.",
+        "Tested, debugged and updated existing applications.",
+        "Wrote technical handbooks documenting design and code."
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "Familj",
+      "url": "https://familj.se/",
+      "description": "Swedish app for expectant and current parents — name swiping, checklists, a shared family calendar and meal planning.",
+      "tech": ["Next.js", "NestJS", "MongoDB"],
+      "featured": true
+    },
+    {
+      "title": "TEPTH",
+      "url": "https://tepth.org",
+      "description": "Public website with a separate React admin panel, powered by an Express.js API and PostgreSQL.",
+      "tech": ["Next.js", "React.js", "Express.js", "PostgreSQL"],
+      "featured": true
+    },
+    {
+      "title": "Vannee Golden Sands",
+      "url": "https://service.vanneegoldensands.com",
+      "description": "Beachfront resort platform on Koh Phangan, Thailand — room booking, dining and wellness, with a React admin panel.",
+      "tech": ["Next.js", "React.js", "Express.js", "PostgreSQL"],
+      "featured": true
+    },
+    {
+      "title": "OUM Security",
+      "url": "https://app.oumsecurity.com",
+      "description": "Security management web application with a React frontend and Laravel API.",
+      "tech": ["React.js", "Laravel", "MySQL"],
+      "featured": false
+    },
+    {
+      "title": "Extraordinary Hunting League",
+      "url": "https://extraordinaryhuntingleague.com/",
+      "description": "Web app for the Extraordinary Hunting League competition platform.",
+      "tech": ["React.js", "Laravel", "MySQL"],
+      "featured": false
+    },
+    {
+      "title": "ExoHL",
+      "url": "https://exohl.com/",
+      "description": "Bird-hunting competition site with videos, statistics, merchandise and donations for hunters and supporters.",
+      "tech": ["Bootstrap", "Laravel", "MySQL"],
+      "featured": false
+    },
+    {
+      "title": "Zenkit",
+      "url": "https://zenkit.app/",
+      "description": "Web application with a React frontend and Laravel backend.",
+      "tech": ["React.js", "Laravel", "MySQL"],
+      "featured": false
+    },
+    {
+      "title": "University Gateway",
+      "url": "https://universitygateway.io",
+      "description": "Platform connecting international universities with recruitment partners and students — admissions, visa guidance and program matching.",
+      "tech": ["Laravel", "React.js", "Bootstrap", "MySQL"],
+      "featured": true
+    },
+    {
+      "title": "Eskayef Pharmaceuticals",
+      "url": "https://www.skfbd.com",
+      "description": "Official website of Eskayef Pharmaceuticals (SK+F), presenting products, facilities and accreditations.",
+      "tech": ["Laravel", "JavaScript", "Bootstrap", "MySQL"],
+      "featured": false
+    },
+    {
+      "title": "Axon Corporation — E-Commerce",
+      "url": "https://axoncorporation.com.au",
+      "description": "Australian online store for hessian, jute and biodegradable products for gardeners, landscapers and wholesale buyers.",
+      "tech": ["Laravel", "JavaScript", "Bootstrap", "MySQL"],
+      "featured": false
+    },
+    {
+      "title": "Education CRM",
+      "url": "https://education.sveducrm.com",
+      "description": "CRM for managing students, leads and applications in the education sector.",
+      "tech": ["Laravel", "React.js", "MySQL"],
+      "featured": false
+    },
+    {
+      "title": "HRM System",
+      "url": "https://hrmfdb.gdnserver.com",
+      "description": "Human resource management system for employees, attendance and payroll workflows.",
+      "tech": ["Laravel", "React.js", "MySQL"],
+      "featured": false
+    }
+  ],
+
+  "openSource": [
+    {
+      "title": "Multi Auth Role Permission",
+      "url": "https://github.com/ShafiulNaeem/multi-auth-role-permission",
+      "description": "A Laravel package for a flexible access-control system: define roles with specific permissions and let users customize permissions beyond their assigned roles.",
+      "tech": ["PHP", "Laravel"]
+    },
+    {
+      "title": "One Command CRUD Operation",
+      "url": "https://github.com/ShafiulNaeem",
+      "description": "A Laravel package that generates complete CRUD operations for your models with a single command, saving development time.",
+      "tech": ["PHP", "Laravel"]
+    }
+  ],
+
+  "education": [
+    { "institution": "Daffodil International University (DIU)", "degree": "BSc in Computer Science & Engineering", "year": "2021" },
+    { "institution": "Royal Media College", "degree": "Higher Secondary Certificate — Science", "year": "2015" },
+    { "institution": "Border Guard Public School and College", "degree": "Secondary School Certificate — Science", "year": "2013" }
+  ],
+
+  "languages": ["Bangla", "English"],
+  "interests": ["Innovation", "Technology", "Collaboration", "Travelling", "Sports", "Reading"]
+}
